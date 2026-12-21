@@ -1,0 +1,14 @@
+# Changelog
+
+## 0.1.0 — 21/12/2026
+
+Primeira versão.
+
+- Modos básico, científico e conversor, trocados pelo menu ⋯; a janela acompanha o modo.
+- Motor decimal de 100 dígitos separado da interface, com aviso claro para divisão por zero e
+  contas sem resultado.
+- Prévia do resultado enquanto se digita; teclado físico e numérico; copiar e colar números e contas.
+- Conversão sem internet em 8 categorias.
+- Histórico local: reutilizar, copiar e limpar.
+- Configurações: tema, graus ou radianos, separador de milhares e guardar histórico.
+- Integração: .desktop, AppStream, ícone, manual, `--help` e `--version`.

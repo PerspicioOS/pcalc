@@ -1,0 +1,49 @@
+Source: pcalc
+Section: math
+Priority: optional
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Build-Depends: debhelper-compat (= 13),
+               cmake (>= 3.21),
+               ninja-build,
+               libboost-dev (>= 1.74),
+               qt6-base-dev (>= 6.7),
+               qt6-declarative-dev (>= 6.7),
+               qt6-declarative-dev-tools (>= 6.7),
+               qt6-svg-dev (>= 6.7),
+               qt6-svg-plugins,
+               qml6-module-perspicio-ui (>= 0.1.0),
+               qml6-module-qtquick,
+               qml6-module-qtquick-controls,
+               qml6-module-qtquick-layouts,
+               qml6-module-qtquick-window,
+               qml6-module-qtquick-templates,
+               qml6-module-qtqml-workerscript
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/PerspicioOS/pcalc
+Vcs-Git: https://github.com/PerspicioOS/pcalc.git
+
+Package: pcalc
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends},
+         qml6-module-qtquick,
+         qml6-module-qtquick-controls,
+         qml6-module-qtquick-layouts,
+         qml6-module-qtquick-window,
+         qml6-module-qtquick-templates,
+         qml6-module-qtqml-workerscript,
+         qml6-module-perspicio-ui (>= 0.1.0),
+         qml6-module-perspicio-ui (<< 0.2~),
+         qt6-svg-plugins
+Description: calculadora compacta do Perspicio OS
+ Calculadora nativa, compacta e minimalista do Perspicio OS, feita em C++
+ com Qt 6. Modo básico, modo científico (potências, raízes, logaritmos,
+ trigonometria em graus ou radianos, fatorial, parênteses) e conversor de
+ unidades (comprimento, massa, temperatura, área, volume, velocidade,
+ tempo e armazenamento digital). As contas são feitas em decimal, com 100
+ dígitos internos: 0,1 + 0,2 dá exatamente 0,3.
+ .
+ Histórico só neste computador, números no formato regional do sistema.
+ Sem telemetria, sem rastreamento, funciona sem internet. A aparência vem
+ do Perspicio UI (qml6-module-perspicio-ui). Instalar a PCalc não remove
+ nem substitui outras calculadoras, como a KCalc.

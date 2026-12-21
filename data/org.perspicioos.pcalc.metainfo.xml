@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (c) 2026 Perspicio OS -->
+<component type="desktop-application">
+  <id>org.perspicioos.pcalc</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>PCalc</name>
+  <summary>Compact, fast and minimalist calculator for Perspicio OS</summary>
+  <summary xml:lang="pt-BR">Calculadora compacta, rápida e minimalista do Perspicio OS</summary>
+  <developer id="org.perspicioos">
+    <name>Perspicio OS</name>
+  </developer>
+  <description>
+    <p>PCalc is the calculator of Perspicio OS: small, quick to open and precise, with the Liquid Glass look of the system.</p>
+    <p xml:lang="pt-BR">A PCalc é a calculadora do Perspicio OS: pequena, rápida para abrir e precisa, com o visual Liquid Glass do sistema.</p>
+    <ul>
+      <li>Basic, scientific and unit converter modes</li>
+      <li xml:lang="pt-BR">Modos básico, científico e conversor de unidades</li>
+      <li>Decimal arithmetic: 0.1 + 0.2 is exactly 0.3</li>
+      <li xml:lang="pt-BR">Contas em decimal: 0,1 + 0,2 dá exatamente 0,3</li>
+      <li>Local history that can be copied, reused and cleared</li>
+      <li xml:lang="pt-BR">Histórico local, para copiar, reutilizar e limpar</li>
+      <li>No telemetry, no tracking, works offline</li>
+      <li xml:lang="pt-BR">Sem telemetria, sem rastreamento, funciona sem internet</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">pcalc.desktop</launchable>
+  <url type="homepage">https://github.com/PerspicioOS/pcalc</url>
+  <url type="vcs-browser">https://github.com/PerspicioOS/pcalc</url>
+  <provides>
+    <binary>pcalc</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+    <category>Calculator</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-21">
+      <description>
+        <p>First version.</p>
+        <p xml:lang="pt-BR">Primeira versão.</p>
+      </description>
+    </release>
+  </releases>
+</component>

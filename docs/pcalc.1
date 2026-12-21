@@ -1,0 +1,35 @@
+.TH PCALC 1 "dezembro de 2026" "PCalc 0.1.0" "Perspicio OS"
+.SH NOME
+pcalc \- calculadora do Perspicio OS
+.SH SINOPSE
+.B pcalc
+[\fB\-\-help\fR | \fB\-\-version\fR]
+.SH DESCRIÇÃO
+A PCalc (Perspicio Calculator) é uma calculadora compacta com modos básico, científico e
+conversor de unidades, histórico local e uso completo pelo teclado.
+.SH OPÇÕES
+.TP
+.BR \-h ", " \-\-help
+Mostra a ajuda e sai.
+.TP
+.BR \-v ", " \-\-version
+Mostra a versão e sai.
+.SH TECLADO
+0\-9, vírgula ou ponto, + \- * / %; Enter ou = calcula; Backspace apaga; Esc ou Delete limpa.
+Ctrl+C copia o resultado; Ctrl+V cola um número ou uma conta. Ctrl+1, Ctrl+2 e Ctrl+3 trocam
+para o básico, o científico e o conversor; Ctrl+H histórico; Ctrl+vírgula configurações;
+Ctrl+Q sai.
+.PP
+No modo científico: ( ) ^ ! e as letras p (π), e, s (sin), c (cos), t (tan), l (log), n (ln)
+e r (raiz quadrada).
+.SH ARQUIVOS
+.TP
+.I ~/.config/Perspicio/PCalc.conf
+Preferências.
+.TP
+.I ~/.local/state/pcalc/history.json
+Histórico (só neste computador; no máximo 200 contas).
+.SH PRIVACIDADE
+A PCalc não usa a internet e não coleta nada.
+.SH LICENÇA
+MIT.

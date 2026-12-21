@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=PCalc
+GenericName=Calculator
+GenericName[pt_BR]=Calculadora
+Comment=Compact, fast and minimalist calculator for Perspicio OS
+Comment[pt_BR]=Calculadora do Perspicio OS
+Exec=pcalc
+TryExec=pcalc
+Icon=pcalc
+Terminal=false
+StartupNotify=true
+StartupWMClass=pcalc
+Categories=Utility;Calculator;
+Keywords=calculator;math;scientific;converter;units;calculadora;conta;matemática;científica;conversor;unidades;

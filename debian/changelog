@@ -1,0 +1,9 @@
+pcalc (0.1.0) unstable; urgency=medium
+
+  * Primeira versão da PCalc, a calculadora do Perspicio OS.
+  * Modos básico, científico e conversor de unidades.
+  * Motor matemático decimal de 100 dígitos, separado da interface.
+  * Histórico local: copiar, reutilizar e limpar.
+  * Integração: .desktop, AppStream, ícone, manual, --help e --version.
+
+ -- Perspicio OS <contato@perspicio.invalid>  Mon, 21 Dec 2026 00:10:00 -0300

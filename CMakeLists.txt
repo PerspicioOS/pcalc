@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(PCalc VERSION 0.1.0 LANGUAGES CXX
+project(PCalc VERSION 0.1.1 LANGUAGES CXX
         DESCRIPTION "Compact, fast and minimalist calculator for Perspicio OS")
 
 set(CMAKE_CXX_STANDARD 17)

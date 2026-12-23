@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 22/12/2026
+
+- Restauração dos testes automatizados originais.
+- Compilação automatizada em Debian 13.
+- Atestados criptográficos de proveniência dos pacotes.
+
 ## 0.1.0 — 21/12/2026
 
 Primeira versão.

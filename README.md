@@ -1,6 +1,6 @@
 # PCalc — Perspicio Calculator
 
-Calculadora nativa, compacta e minimalista do **Perspicio OS** (versão 0.1.0).
+Calculadora nativa, compacta e minimalista do **Perspicio OS** (versão 0.1.1).
 C++17, Qt 6, QML e Perspicio UI. Licença MIT.
 
 ![Básico](docs/images/basico.png) ![Conversor](docs/images/conversor.png)
@@ -25,7 +25,7 @@ Perspicio já usam. Na pasta da PCalc:
 
 ```sh
 ./build-deb.sh                          # instala as dependências de compilação e gera o .deb
-sudo apt install ../pcalc_0.1.0_amd64.deb
+sudo apt install ../pcalc_0.1.1_amd64.deb
 ```
 
 Só compilar e testar, sem instalar: `./build.sh` (abre com `./build.sh --run`).

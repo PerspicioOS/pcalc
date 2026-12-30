@@ -11,5 +11,6 @@ Icon=pcalc
 Terminal=false
 StartupNotify=true
 StartupWMClass=pcalc
+X-Perspicio-OpenExpression=true
 Categories=Utility;Calculator;
 Keywords=calculator;math;scientific;converter;units;calculadora;conta;matemática;científica;conversor;unidades;

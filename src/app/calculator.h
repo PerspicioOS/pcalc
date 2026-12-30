@@ -34,12 +34,16 @@ public:
     Q_INVOKABLE bool copy() const;
     Q_INVOKABLE bool paste();
     Q_INVOKABLE void useHistory(int row);
+    // Conta recebida de outro programa (pcalc --expression): mostra o resultado, sem gravar no histórico.
+    // Falso se não for uma conta; nada muda.
+    bool open(const QString &expression);
 
 signals:
     void changed();
 
 private:
     void refresh();
+    bool insert(const QString &text);
     void equals();
     void continueFromResult();
     pcalc::AngleUnit angleUnit() const;

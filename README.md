@@ -1,6 +1,6 @@
 # PCalc — Perspicio Calculator
 
-Calculadora nativa, compacta e minimalista do **Perspicio OS** (versão 0.1.1).
+Calculadora nativa, compacta e minimalista do **Perspicio OS** (versão 0.1.2).
 C++17, Qt 6, QML e Perspicio UI. Licença MIT.
 
 ![Básico](docs/images/basico.png) ![Conversor](docs/images/conversor.png)
@@ -25,7 +25,7 @@ Perspicio já usam. Na pasta da PCalc:
 
 ```sh
 ./build-deb.sh                          # instala as dependências de compilação e gera o .deb
-sudo apt install ../pcalc_0.1.1_amd64.deb
+sudo apt install ../pcalc_0.1.2_amd64.deb
 ```
 
 Só compilar e testar, sem instalar: `./build.sh` (abre com `./build.sh --run`).
@@ -44,6 +44,11 @@ Instalar a PCalc não remove nem altera a KCalc.
 | ( ) ^ ! p e s c t l n r | no científico: π, e, sin, cos, tan, log, ln, √ |
 
 Clique direito no visor: Copiar e Colar.
+
+## Abrir com uma conta pronta
+
+`pcalc --expression "15%*200"` abre com a conta escrita e o resultado, sem gravar no histórico. É o que o Scout 0.2.0
+usa em Ctrl+Enter. O `pcalc.desktop` declara `X-Perspicio-OpenExpression=true` para que ele saiba que pode.
 
 ## Como as contas funcionam
 

@@ -177,11 +177,21 @@ bool Calculator::copy() const
     return true;
 }
 
-bool Calculator::paste()
+bool Calculator::paste() { return insert(QGuiApplication::clipboard()->text()); }
+
+bool Calculator::open(const QString &expression)
 {
-    const std::string text = QGuiApplication::clipboard()->text().toStdString();
+    if (!insert(expression))
+        return false;
+    if (Settings::instance()->mode() == QLatin1String("converter"))    // lá a conta não apareceria
+        Settings::instance()->setMode(QStringLiteral("basic"));
+    return true;
+}
+
+bool Calculator::insert(const QString &text)
+{
     Expression e = m_finished ? Expression() : m_expr;
-    if (!e.paste(text, numberFormat()))
+    if (!e.paste(text.toStdString(), numberFormat()))
         return false;
     m_expr = e;
     m_finished = false;

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 29/12/2026
+
+- `pcalc --expression "15%*200"` abre com a conta pronta. É o que o Scout 0.2.0 usa em Ctrl+Enter.
+
 ## 0.1.1 — 22/12/2026
 
 - Restauração dos testes automatizados originais.

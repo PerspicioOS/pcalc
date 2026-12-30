@@ -135,6 +135,28 @@ private slots:
         QCOMPARE(c.result(), QStringLiteral("20"));
     }
 
+    // pcalc --expression, com as formas que o Scout envia
+    void openExpression()
+    {
+        const int before = History::instance()->rowCount();
+        const QList<std::pair<const char *, const char *>> cases = {
+            {"15%*200", "30"}, {"2*(-3)", "-6"}, {"-(2+2)", "-4"}, {"2^(-2)", "0.25"}, {"sqrt(144)+1", "13"}, {"200+10%", "220"},
+            {"1234.1250*2", "2468.25"}, {"12.5+3.5", "16"}};
+        for (const auto &[text, result] : cases) {
+            Calculator c;
+            QVERIFY2(c.open(QString::fromLatin1(text)), text);
+            QCOMPARE(c.result(), f(result));
+        }
+        Calculator c;
+        QVERIFY(!c.open(QStringLiteral("$(ls)")));
+        QCOMPARE(c.expression(), QStringLiteral("0"));
+        QCOMPARE(History::instance()->rowCount(), before);
+        // No conversor a conta não apareceria
+        Settings::instance()->setMode(QStringLiteral("converter"));
+        QVERIFY(c.open(QStringLiteral("2+2")));
+        QCOMPARE(Settings::instance()->mode(), QStringLiteral("basic"));
+    }
+
     void history()
     {
         History *h = History::instance();

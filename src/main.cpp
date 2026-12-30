@@ -13,12 +13,14 @@
 
 #include <time.h>
 
+#include "app/calculator.h"
 #include "ui/iconprovider.h"
 
 Q_IMPORT_QML_PLUGIN(PCalcPlugin)
 
 int main(int argc, char *argv[])
 {
+    QString expression;
     // 1) Linha de comando sem interface: "pcalc --help" e "pcalc --version" funcionam sem tela
     {
         QCoreApplication core(argc, argv);
@@ -34,6 +36,10 @@ int main(int argc, char *argv[])
                                                QStringLiteral("Mostra a versão e sai."));
         parser.addOption(helpOption);
         parser.addOption(versionOption);
+        const QCommandLineOption expressionOption(QStringLiteral("expression"),
+                                                  QStringLiteral("Abre com esta conta, sem gravar no histórico."),
+                                                  QStringLiteral("conta"));
+        parser.addOption(expressionOption);
         // Opções do próprio Qt (-platform etc.) já foram lidas; o resto precisa ser conhecido
         if (!parser.parse(core.arguments()) || !parser.positionalArguments().isEmpty()) {
             const QString what = parser.positionalArguments().isEmpty()
@@ -50,6 +56,7 @@ int main(int argc, char *argv[])
             QTextStream(stdout) << "pcalc " PCALC_VERSION "\n";
             return 0;
         }
+        expression = parser.value(expressionOption);
     }
 
     // 2) Interface
@@ -70,6 +77,11 @@ int main(int argc, char *argv[])
     engine.loadFromModule("PCalc", "Main");
     if (engine.rootObjects().isEmpty())
         return 1;
+    if (!expression.isEmpty()) {
+        auto *calculator = engine.singletonInstance<Calculator *>("PCalc", "Calculator");
+        if (!calculator || !calculator->open(expression))
+            QTextStream(stderr) << "pcalc: conta não reconhecida: " << expression << "\n";
+    }
 
     // Medição (docs/RELATORIO.md): com PCALC_BENCH=1, imprime quando o primeiro quadro apareceu
     // (relógio monotônico, em ms) e a memória do processo dois segundos depois, e sai.

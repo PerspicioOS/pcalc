@@ -1,13 +1,17 @@
-.TH PCALC 1 "dezembro de 2026" "PCalc 0.1.1" "Perspicio OS"
+.TH PCALC 1 "dezembro de 2026" "PCalc 0.1.2" "Perspicio OS"
 .SH NOME
 pcalc \- calculadora do Perspicio OS
 .SH SINOPSE
 .B pcalc
-[\fB\-\-help\fR | \fB\-\-version\fR]
+[\fB\-\-expression\fR \fIconta\fR | \fB\-\-help\fR | \fB\-\-version\fR]
 .SH DESCRIÇÃO
 A PCalc (Perspicio Calculator) é uma calculadora compacta com modos básico, científico e
 conversor de unidades, histórico local e uso completo pelo teclado.
 .SH OPÇÕES
+.TP
+.BI \-\-expression " conta"
+Abre com uma conta já escrita, como 15%*200. Ela não é gravada no histórico. Outros programas do
+Perspicio OS usam esta opção quando o pcalc.desktop declara X\-Perspicio\-OpenExpression=true.
 .TP
 .BR \-h ", " \-\-help
 Mostra a ajuda e sai.
